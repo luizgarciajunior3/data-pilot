@@ -1,3 +1,6 @@
+<img width="1279" height="736" alt="Captura de tela 2026-12-29 180430" src="https://github.com/user-attachments/assets/bc7f6c20-c52f-4d50-9f08-a7bc9c5245b2" />
+<img width="1277" height="689" alt="Captura de tela 2026-12-29 180337" src="https://github.com/user-attachments/assets/998c2db5-c214-40d4-b90c-166fbbe68a15" />
+<img width="1278" height="767" alt="Captura de tela 2026-12-29 180419" src="https://github.com/user-attachments/assets/48738b4f-d560-4a11-b5b7-bf8702681d77" />
 # 📊 Data Pilot — Análise Inteligente de Dados com Agentes de IA
 
 Aplicação desenvolvida para o desafio **Data Pilot** da **DIO**, combinando um painel interativo de vendas em **Streamlit + Plotly** com um agente conversacional baseado em **Function Calling (Tools)** via **OpenRouter**, capaz de responder perguntas de negócio com precisão matemática sem inventar números.
